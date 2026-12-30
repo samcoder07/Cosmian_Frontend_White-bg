@@ -1,0 +1,79 @@
+.section {
+  background: linear-gradient(110deg, #f5faf9, #fff 50%);
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(40px, 8vw, 140px);
+  align-items: start;
+}
+.intro {
+  position: sticky;
+  top: 130px;
+}
+.intro h2 {
+  max-width: 15ch;
+  margin: 20px 0;
+  font-size: clamp(2.5rem, 4.6vw, 5rem);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.intro em { font-family: Georgia, serif; font-weight: 400; color: #0a716f; }
+.intro p { max-width: 43ch; margin: 0 0 26px; }
+.timeline {
+  --marker: 42px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--marker) 1fr;
+  gap: clamp(16px, 2.2vw, 36px);
+}
+.timeline li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--marker) / 2);
+  top: var(--marker);
+  bottom: 0;
+  width: 1px;
+  background: #bdd5d3;
+}
+.marker {
+  display: grid;
+  place-items: center;
+  width: var(--marker);
+  height: var(--marker);
+  border: 1px solid #c1d9d6;
+  border-radius: 50%;
+  background: #f1f8f7;
+  color: #145d60;
+  font: 600 .81rem ui-monospace, monospace;
+}
+.timeline li:first-child .marker { background: #145d60; color: white; border-color: #145d60; }
+.detail { padding: 6px 0 clamp(22px, 2.5vw, 38px); }
+.timeline li + li .detail { border-top: 1px solid #dce8e6; }
+.detail h3 { margin: 0 0 6px; font-size: clamp(1.2rem, 1.6vw, 1.55rem); }
+.detail p { margin: 0; max-width: 57ch; font-size: .96rem; }
+.timeline li:last-child .detail { padding-bottom: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .detail {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    @keyframes reveal { from { opacity: .66; transform: translateY(10px); } }
+  }
+}
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; gap: 36px; }
+  .intro { position: static; }
+  .timeline { --marker: 36px; }
+}
+@media (max-height: 610px) {
+  .intro { position: static; }
+}

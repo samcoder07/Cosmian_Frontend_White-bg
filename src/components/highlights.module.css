@@ -1,0 +1,68 @@
+.section {
+  background: #f4f8f7;
+  border-block: 1px solid #dfebe8;
+}
+.heading {
+  margin: 0 0 clamp(24px, 3vw, 44px);
+  font-size: clamp(2rem, 3.8vw, 4rem);
+  letter-spacing: -.055em;
+  line-height: 1.08;
+}
+.grid {
+  display: grid;
+  grid-template-columns: .95fr 1fr 1fr;
+  gap: 14px;
+}
+.founded, .fact {
+  border-radius: 18px;
+  padding: clamp(22px, 2.3vw, 42px);
+}
+.founded {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: radial-gradient(ellipse at top right, #20736c, #0d3e43 64%, #092d38);
+  color: #fff;
+}
+.founded::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -20%;
+  background: repeating-radial-gradient(ellipse at 90% 7%, transparent 0 19px, #b0eed22b 20px, transparent 21px);
+  mask-image: linear-gradient(#000 28%, transparent 87%);
+}
+.founded span { font-size: .93rem; color: #cdf0e8; }
+.founded strong { font-size: clamp(4.3rem, 7vw, 8rem); letter-spacing: -.075em; line-height: 1.08; }
+.fact { background: white; border: 1px solid #dce7e4; }
+.fact h3 { font-size: clamp(1.15rem, 1.6vw, 1.55rem); margin: 18px 0 8px; }
+.fact p { margin: 0; max-width: 45ch; font-size: .94rem; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .fact, .founded {
+      animation: arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    .founded::before {
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+    @keyframes arrive { from { opacity: .62; transform: translateY(18px); } }
+    @keyframes drift { from { transform: translateY(-4%); } to { transform: translateY(4%); } }
+  }
+}
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .founded { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; gap: 10px; }
+  .fact { display: grid; grid-template-columns: 28px 1fr; gap: 8px 16px; }
+  .fact h3 { align-self: center; margin: 0; }
+  .fact p { grid-column: 2; }
+}
