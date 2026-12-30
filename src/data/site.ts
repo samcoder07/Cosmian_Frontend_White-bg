@@ -26,14 +26,19 @@ export const principles = [
   { title: "Engineering Excellence", description: "We focus on clean architecture, reliable development practices, security and long-term scalability." },
   { title: "Collaborative Partnership", description: "We work closely with clients, maintain transparent communication and align technology decisions with business objectives." },
 ];
-export const highlights = ["Established in 2023", "Technology & Product Engineering", "AI-First Development", "End-to-End Digital Solutions", "Multiple Industry Expertise"];
+export const highlights = [
+  { title: "Product engineering", icon: "code", description: "We design and build web, mobile and enterprise software around the people who use it." },
+  { title: "Applied AI", icon: "brain", description: "We use AI to help teams search documents, automate workflows and make sense of their data." },
+  { title: "Full product lifecycle", icon: "layers", description: "Our team works with you through discovery, design, development, launch and ongoing support." },
+  { title: "Industry expertise", icon: "globe", description: "Our work spans healthcare, financial services, education, retail and enterprise operations." },
+];
 export const process = [
-  { title: "Discover", description: "We understand your business, goals, users and technical requirements." },
-  { title: "Plan & Design", description: "We define the architecture, product roadmap, user experience and development strategy." },
-  { title: "Engineer", description: "Our team develops your product using modern technologies and proven engineering practices." },
-  { title: "Test & Validate", description: "We perform functional, performance, security and quality testing to ensure reliability." },
-  { title: "Deploy & Launch", description: "We prepare your application for production with deployment, infrastructure and release management." },
-  { title: "Support & Scale", description: "We provide ongoing maintenance, improvements and technical support as your business evolves." },
+  { title: "Discover", description: "We map how your users work today and agree on the problem the product needs to solve." },
+  { title: "Plan & Design", description: "We turn those findings into user flows, a technical design and a roadmap for the first release." },
+  { title: "Engineer", description: "Our engineers build the core workflows and connect them to the systems your team already uses." },
+  { title: "Test & Validate", description: "We test the journeys users rely on and check performance and security before release." },
+  { title: "Deploy & Launch", description: "We configure the production environment and coordinate the rollout with your team." },
+  { title: "Support & Scale", description: "After launch, we maintain the software and use feedback to guide improvements as usage grows." },
 ];
 
 export const services = [
