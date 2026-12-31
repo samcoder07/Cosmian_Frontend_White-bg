@@ -1,0 +1,439 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 12%, #f4faf9 100%);
+  border-block: 1px solid #e1eeeb;
+  padding: clamp(72px, 8vw, 112px) 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header matching ServicesSection & AISection */
+.intro {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: end;
+  gap: clamp(1.5rem, 6vw, 5rem);
+  margin-bottom: clamp(2rem, 3.8vw, 3.2rem);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #0877b9;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.intro h2 {
+  max-width: 15ch;
+  margin: 0.25em 0 0;
+  font-size: clamp(2.4rem, 4.6vw, 4.4rem);
+  font-weight: 750;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  color: var(--cosmian-navy);
+  text-wrap: balance;
+}
+
+.intro em {
+  color: #087974;
+  font: italic 1.04em Georgia, serif;
+}
+
+.introSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.introSide p {
+  max-width: 44ch;
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--text);
+}
+
+/* Pill CTA matching Cosmian's primary teal-blue brand gradient */
+.ctaPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--cosmian-gradient);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 12px 26px -12px rgba(8, 119, 185, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.ctaPill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -12px rgba(8, 119, 185, 0.6);
+  filter: brightness(1.03);
+}
+
+.ctaPill svg {
+  transition: transform 0.25s ease;
+}
+
+.ctaPill:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* 8-panel horizontal vertical-accordion strip in light white/mint theme */
+.accordion {
+  display: flex;
+  gap: 10px;
+  height: clamp(460px, 58vh, 560px);
+  width: 100%;
+}
+
+.panel {
+  position: relative;
+  flex: 1 1 0%;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #d5e6e2;
+  background: linear-gradient(
+    180deg,
+    #e6f5f2 0%,
+    #f2faf8 38%,
+    #ffffff 74%,
+    #ffffff 100%
+  );
+  box-shadow: 0 10px 24px -22px rgba(10, 56, 62, 0.28);
+  cursor: pointer;
+  transition:
+    flex 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    background 0.4s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Soft light-teal top accent sheen on collapsed strips */
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 58% 0;
+  background: linear-gradient(
+    180deg,
+    rgba(3, 219, 169, 0.14) 0%,
+    rgba(8, 119, 185, 0.04) 48%,
+    transparent 100%
+  );
+  opacity: 0.7;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+
+.panel:not(.active):hover,
+.panel:not(.active):focus-visible {
+  border-color: #7cc4b7;
+  background: linear-gradient(
+    180deg,
+    #d7f0eb 0%,
+    #ebf7f5 42%,
+    #ffffff 80%,
+    #ffffff 100%
+  );
+  box-shadow: 0 16px 32px -22px rgba(8, 121, 116, 0.38);
+}
+
+.panel:focus-visible {
+  outline: 2px solid #087974;
+  outline-offset: -2px;
+}
+
+.active {
+  flex: 4.35 1 0%;
+  background: #ffffff;
+  border-color: #93cec3;
+  box-shadow: 0 22px 46px -28px rgba(10, 58, 64, 0.32);
+  cursor: default;
+}
+
+.active::before {
+  opacity: 0;
+}
+
+/* Full-bleed trigger button for collapsed strips */
+.trigger {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.active .trigger {
+  pointer-events: none;
+}
+
+/* Rotated vertical title */
+.verticalTitle {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+  pointer-events: none;
+  transition: all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.verticalTitle span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: clamp(0.95rem, 1.15vw, 1.14rem);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: #163d41;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.panel:not(.active):hover .verticalTitle span {
+  color: #087974;
+}
+
+/* When expanded, pin the vertical title neatly inside the lower-right edge */
+.active .verticalTitle {
+  inset: auto 0 0 auto;
+  width: 72px;
+  height: 52%;
+  padding-bottom: 28px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.active .verticalTitle span {
+  color: var(--cosmian-navy);
+  font-weight: 700;
+}
+
+/* Expanded panel photograph fading seamlessly into pure white */
+.media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56%;
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(1.06);
+  transition:
+    opacity 0.55s ease,
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.active .media {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.media img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.media::after {
+  content: "";
+  position: absolute;
+  inset: 44% 0 0 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.88) 78%, #ffffff 100%);
+  pointer-events: none;
+}
+
+/* Expanded lower-left details */
+.content {
+  position: absolute;
+  left: 0;
+  right: 72px;
+  bottom: 0;
+  height: 44%;
+  padding: 20px clamp(20px, 2.8vw, 38px) clamp(26px, 3vw, 36px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.active .content {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+  pointer-events: auto;
+}
+
+.detailRow {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2vw, 24px);
+}
+
+.circleIndex {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid #087974;
+  color: #087974;
+  font-size: 1.18rem;
+  font-weight: 600;
+  background: #eaf8f5;
+  box-shadow: 0 8px 20px -10px rgba(8, 121, 116, 0.35);
+}
+
+.description {
+  margin: 0;
+  font-size: clamp(0.88rem, 1vw, 0.98rem);
+  line-height: 1.62;
+  color: #465a6a;
+  max-width: 36ch;
+}
+
+.exploreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-left: calc(56px + clamp(16px, 2vw, 24px));
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #087974;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.exploreLink:hover {
+  gap: 13px;
+  color: #0877b9;
+}
+
+/* Tablet & mobile: light vertical accordion stack */
+@media (max-width: 1020px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .accordion {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
+
+  .panel {
+    flex: none;
+    height: 62px;
+    transition: height 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+  }
+
+  .active {
+    flex: none;
+    height: 410px;
+  }
+
+  .verticalTitle {
+    inset: 0;
+    justify-content: flex-start;
+    padding: 0 22px;
+  }
+
+  .verticalTitle span {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 1rem;
+  }
+
+  .active .verticalTitle {
+    display: none;
+  }
+
+  .media {
+    height: 55%;
+  }
+
+  .content {
+    right: 0;
+    height: 45%;
+    padding: 18px 20px 22px;
+    gap: 12px;
+  }
+
+  .circleIndex {
+    width: 46px;
+    height: 46px;
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+    max-width: none;
+  }
+
+  .exploreLink {
+    margin-left: calc(46px + 16px);
+  }
+}
+
+@media (max-width: 540px) {
+  .active {
+    height: 390px;
+  }
+
+  .detailRow {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .exploreLink {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .verticalTitle,
+  .media,
+  .content,
+  .ctaPill {
+    transition: none !important;
+  }
+}

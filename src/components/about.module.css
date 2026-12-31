@@ -41,7 +41,7 @@
   display: block;
   aspect-ratio: 1.25;
 }
-.photo { object-fit: cover; }
+.photo { object-fit: cover; object-position: center 22%; }
 .poster::after {
   content: "";
   position: absolute;
@@ -73,30 +73,6 @@
 .values svg { color: #117775; }
 .values h3 { margin: .9rem 0 .55rem; font-size: 1.15rem; }
 .values p { margin: 0; max-width: 40ch; font-size: .92rem; }
-.analysisOverlay {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  display: none;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .analysisOverlay { display: block; }
-  /* Source-image coordinates keep the sweep inside the photographed display. */
-  .scanArea { clip-path: polygon(997px 268px, 1249px 223px, 1249px 659px, 997px 599px); }
-  .scanBeam {
-    fill: rgba(91, 255, 220, .22);
-    stroke: rgba(130, 255, 227, .75);
-    stroke-width: 1.5;
-    animation: inspectPart 6s ease-in-out infinite;
-  }
-  @keyframes inspectPart {
-    0%, 10% { transform: translateY(-35px); opacity: 0; }
-    18%, 72% { opacity: 1; }
-    82%, 100% { transform: translateY(415px); opacity: 0; }
-  }
-}
 @media (max-width: 900px) {
   .layout, .values { grid-template-columns: 1fr; }
   .poster::before { aspect-ratio: 1.55; }
