@@ -13,23 +13,10 @@ import {
   TrendingUp,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { reasons } from "@/data/site";
-import styles from "./reasons.module.css";
+import { reasons, featuredProofs } from "@/data/site";
+import styles from "@/styles/reasons.module.css";
 
-const pillarMeta: { Icon: LucideIcon; label: string }[] = [
-  { Icon: BrainCircuit, label: "Strategy" },
-  { Icon: Code2, label: "Architecture" },
-  { Icon: Sparkles, label: "Applied AI" },
-  { Icon: ShieldCheck, label: "Security" },
-  { Icon: Handshake, label: "Clarity" },
-  { Icon: TrendingUp, label: "Scalability" },
-];
-
-const featuredProofs = [
-  "Discovery-led roadmaps",
-  "Measurable business outcomes",
-  "Long-term product alignment",
-];
+const pillarIcons: Record<string, LucideIcon> = { BrainCircuit, Code2, Sparkles, ShieldCheck, Handshake, TrendingUp };
 
 export function ReasonsShowcase() {
   const gridRef = useRef<HTMLDivElement>(null);
@@ -69,8 +56,8 @@ export function ReasonsShowcase() {
   const [first, ...rest] = reasons;
   const middle = rest.slice(0, 4);
   const last = rest[4];
-  const FirstIcon = pillarMeta[0].Icon;
-  const LastIcon = pillarMeta[5].Icon;
+  const FirstIcon = pillarIcons[first.icon] ?? BrainCircuit;
+  const LastIcon = pillarIcons[last.icon] ?? TrendingUp;
 
   return (
     <div
@@ -105,7 +92,8 @@ export function ReasonsShowcase() {
       {/* Cards 02 - 05 */}
       {middle.map((reason, idx) => {
         const metaIndex = idx + 1;
-        const { Icon, label } = pillarMeta[metaIndex];
+        const { label } = reason;
+        const Icon = pillarIcons[reason.icon] ?? Sparkles;
         const isMint = metaIndex === 2;
 
         return (
@@ -147,7 +135,7 @@ export function ReasonsShowcase() {
             <div className={styles.wideCopy}>
               <span className={styles.pillarTag}>
                 <i aria-hidden="true" />
-                06 · {pillarMeta[5].label}
+                06 · {last.label}
               </span>
               <h3>{last.title}</h3>
               <p>{last.description}</p>

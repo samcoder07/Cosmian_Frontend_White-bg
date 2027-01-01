@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Innovation with Purpose",
+    "description": "We use emerging technologies to solve meaningful business problems and create measurable value.",
+    "icon": "Sparkles"
+  },
+  {
+    "title": "Engineering Excellence",
+    "description": "We focus on clean architecture, reliable development practices, security and long-term scalability.",
+    "icon": "Layers3"
+  },
+  {
+    "title": "Collaborative Partnership",
+    "description": "We work closely with clients, maintain transparent communication and align technology decisions with business objectives.",
+    "icon": "MessagesSquare"
+  }
+]

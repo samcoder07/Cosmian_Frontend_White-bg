@@ -10,58 +10,10 @@ import {
   Smartphone,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { technologies } from "@/data/site";
-import styles from "./technologies.module.css";
+import { technologies, marqueeRowA, marqueeRowB, marqueeRowC } from "@/data/site";
+import styles from "@/styles/technologies.module.css";
 
-const categoryIcons: Record<string, LucideIcon> = {
-  "AI & Machine Learning": BrainCircuit,
-  "Web Development": Globe,
-  "Backend Development": Server,
-  "Mobile Development": Smartphone,
-  "Databases & Storage": Database,
-  "Cloud & DevOps": Cloud,
-  "Architecture & Integration": Network,
-};
-
-const marqueeRowA = [
-  "Python",
-  "LangChain",
-  "LangGraph",
-  "OpenAI APIs",
-  "Gemini",
-  "TensorFlow",
-  "PyTorch",
-  "Hugging Face",
-  "Vector Databases",
-];
-
-const marqueeRowB = [
-  "React.js",
-  "Next.js",
-  "TypeScript",
-  "Node.js",
-  "NestJS",
-  "FastAPI",
-  "Flutter",
-  "React Native",
-  "Spring Boot",
-  "ASP.NET Core",
-];
-
-const marqueeRowC = [
-  "AWS",
-  "Microsoft Azure",
-  "Google Cloud",
-  "Docker",
-  "Kubernetes",
-  "Terraform",
-  "PostgreSQL",
-  "MongoDB",
-  "Redis",
-  "GraphQL",
-  "Microservices",
-  "GitHub Actions",
-];
+const categoryIcons: Record<string, LucideIcon> = { BrainCircuit, Globe, Server, Smartphone, Database, Cloud, Network };
 
 export function TechnologiesShowcase() {
   return (
@@ -69,7 +21,7 @@ export function TechnologiesShowcase() {
       {/* Compact pillar overview strip */}
       <div className={styles.pillarStrip} aria-label="Core technology disciplines">
         {technologies.map((tech, i) => {
-          const Icon = categoryIcons[tech.title] ?? Network;
+          const Icon = categoryIcons[tech.icon] ?? Network;
           return (
             <div key={tech.title} className={styles.pillarChip}>
               <span className={styles.pillarIcon} aria-hidden="true">

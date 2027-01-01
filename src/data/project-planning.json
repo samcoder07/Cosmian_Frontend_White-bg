@@ -1,0 +1,42 @@
+[
+  {
+    "title": "MVP Development",
+    "description": "Test a product idea with your first users.",
+    "questions": [
+      "Who will use the first version, and what problem will it solve?",
+      "Which features are essential for launch?",
+      "How will you know the first release was successful?"
+    ],
+    "icon": "Rocket"
+  },
+  {
+    "title": "Business Applications",
+    "description": "Connect workflows, dashboards and business tools.",
+    "questions": [
+      "Which manual tasks take the most time today?",
+      "Who needs to view, edit or approve information?",
+      "Which tools and data sources need to connect?"
+    ],
+    "icon": "PanelsTopLeft"
+  },
+  {
+    "title": "AI-Powered Applications",
+    "description": "Add AI assistants, search or automation to your product.",
+    "questions": [
+      "Which task should the AI handle for your users?",
+      "What data can it use, and what must stay private?",
+      "How will you measure accuracy and flag cases for human review?"
+    ],
+    "icon": "BrainCircuit"
+  },
+  {
+    "title": "Enterprise Platforms",
+    "description": "Build secure systems across teams and locations.",
+    "questions": [
+      "How many users and transactions must the platform support?",
+      "Which existing systems and records need to migrate?",
+      "What security, access and uptime requirements apply?"
+    ],
+    "icon": "Blocks"
+  }
+]

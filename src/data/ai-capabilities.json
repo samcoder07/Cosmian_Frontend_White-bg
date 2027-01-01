@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Generative AI Applications",
+    "description": "Build AI-powered applications that generate content, understand context and assist users.",
+    "example": "Draft a product description from a catalog entry for an editor to review.",
+    "icon": "Sparkles"
+  },
+  {
+    "title": "Custom AI Agents",
+    "description": "Develop intelligent agents that can understand instructions, use tools, interact with APIs and complete business tasks.",
+    "example": "Turn a support request into a ticket and route it to the right team.",
+    "icon": "Bot"
+  },
+  {
+    "title": "RAG & Enterprise Knowledge Systems",
+    "description": "Connect AI models with your internal documents, databases and knowledge sources to provide relevant, context-aware responses.",
+    "example": "Answer an employee’s policy question with a link to the relevant handbook passage.",
+    "icon": "Database"
+  },
+  {
+    "title": "AI Workflow Automation",
+    "description": "Automate repetitive business processes using intelligent agents, integrations and workflow orchestration.",
+    "example": "Extract invoice details and flag missing fields before approval.",
+    "icon": "Layers3"
+  },
+  {
+    "title": "Conversational AI",
+    "description": "Build intelligent chat and voice experiences for customer support, internal assistance and business communication.",
+    "example": "Let customers check an order by chat or voice and hand off exceptions to a person.",
+    "icon": "MessagesSquare"
+  }
+]

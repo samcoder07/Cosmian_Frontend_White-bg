@@ -1,0 +1,37 @@
+[
+  {
+    "title": "AI & Machine Learning",
+    "items": "Python, LangChain, LangGraph, OpenAI APIs, Gemini, TensorFlow, PyTorch, Hugging Face, Vector Databases",
+    "icon": "BrainCircuit"
+  },
+  {
+    "title": "Web Development",
+    "items": "React.js, Next.js, Angular, Vue.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS",
+    "icon": "Globe"
+  },
+  {
+    "title": "Backend Development",
+    "items": "Node.js, Express.js, NestJS, Python, FastAPI, Java, Spring Boot, PHP, Laravel, ASP.NET Core",
+    "icon": "Server"
+  },
+  {
+    "title": "Mobile Development",
+    "items": "Flutter, React Native, Swift, Kotlin, Android, iOS",
+    "icon": "Smartphone"
+  },
+  {
+    "title": "Databases & Storage",
+    "items": "PostgreSQL, MySQL, MongoDB, Redis, Microsoft SQL Server, Elasticsearch, Vector Databases",
+    "icon": "Database"
+  },
+  {
+    "title": "Cloud & DevOps",
+    "items": "AWS, Microsoft Azure, Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins",
+    "icon": "Cloud"
+  },
+  {
+    "title": "Architecture & Integration",
+    "items": "REST APIs, GraphQL, Microservices, WebSockets, OAuth 2.0, Third-Party Integrations, Message Queues",
+    "icon": "Network"
+  }
+]

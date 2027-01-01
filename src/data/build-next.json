@@ -1,0 +1,8 @@
+{
+  "label": "Let’s build what’s next",
+  "title": "Bring your idea",
+  "emphasis": "to life.",
+  "description": "Tell us what you want to build or improve. We’ll help you plan the first release, modernize your software or find where AI can help your team.",
+  "primary": { "label": "Start your project", "href": "/contact" },
+  "secondary": { "label": "Explore our work", "href": "/portfolio" }
+}

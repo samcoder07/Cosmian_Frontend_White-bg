@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Agile Development",
+    "description": "Collaborative development with iterative releases and regular progress reviews.",
+    "diagram": "iteration"
+  },
+  {
+    "title": "Architecture & Code Quality",
+    "description": "Maintainable architecture, coding standards and peer reviews.",
+    "diagram": "layers"
+  },
+  {
+    "title": "Dedicated Testing",
+    "description": "Functional testing, automated testing and quality validation.",
+    "diagram": "testing"
+  },
+  {
+    "title": "CI/CD & Deployment",
+    "description": "Automated build, test and deployment workflows.",
+    "diagram": "pipeline"
+  },
+  {
+    "title": "Security Considerations",
+    "description": "Secure development practices and appropriate application-level safeguards.",
+    "diagram": "security"
+  },
+  {
+    "title": "Post-Launch Support",
+    "description": "Maintenance, monitoring and ongoing improvements.",
+    "diagram": "monitoring"
+  }
+]

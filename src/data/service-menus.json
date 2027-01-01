@@ -1,0 +1,50 @@
+[
+  {
+    "title": "AI & Intelligent Solutions",
+    "href": "/services/ai-development",
+    "links": [
+      "Artificial Intelligence Development",
+      "Generative AI Development",
+      "AI Agent Development",
+      "RAG Development",
+      "AI Chatbot Development",
+      "LLM Integration",
+      "AI Workflow Automation"
+    ]
+  },
+  {
+    "title": "Web & Software Development",
+    "href": "/services/software-development",
+    "links": [
+      "Custom Software Development",
+      "Web Application Development",
+      "Enterprise Software Development",
+      "SaaS Product Development",
+      "API Development & Integration",
+      "Legacy Application Modernization"
+    ]
+  },
+  {
+    "title": "Mobile Development",
+    "href": "/services/mobile-development",
+    "links": [
+      "Android App Development",
+      "iOS App Development",
+      "Cross-Platform Development",
+      "Flutter Development",
+      "React Native Development"
+    ]
+  },
+  {
+    "title": "Cloud & Engineering",
+    "href": "/services/cloud-devops",
+    "links": [
+      "Cloud Solutions",
+      "AWS Development",
+      "DevOps & CI/CD",
+      "Docker & Kubernetes",
+      "Database Architecture",
+      "Software Testing & QA"
+    ]
+  }
+]

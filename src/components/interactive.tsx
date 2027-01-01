@@ -1,18 +1,13 @@
 "use client";
+import type { LucideIcon } from "lucide-react";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, BrainCircuit, ChevronDown, Cloud, Layers3, PanelsTopLeft, Smartphone } from "lucide-react";
-import studio from "./services.module.css";
+import studio from "@/styles/services.module.css";
 import { faqs, services } from "@/data/site";
 
-const serviceNavigation = {
-  "ai-development": { label: "AI & automation", Icon: BrainCircuit },
-  "software-development": { label: "Software engineering", Icon: Layers3 },
-  "mobile-development": { label: "Mobile applications", Icon: Smartphone },
-  "cloud-devops": { label: "Cloud & DevOps", Icon: Cloud },
-  "ui-ux-quality-engineering": { label: "Design & quality", Icon: PanelsTopLeft },
-};
+const serviceIcons: Record<string, LucideIcon> = { BrainCircuit, Layers3, Smartphone, Cloud, PanelsTopLeft };
 
 export function ServiceShowcase() {
   const [active, setActive] = useState(0);
@@ -22,7 +17,8 @@ export function ServiceShowcase() {
     <div className={studio.showcase}>
       <div className={studio.tabs} role="tablist" aria-label="Engineering services" aria-orientation="horizontal">
         {services.map((item, index) => {
-          const { label, Icon } = serviceNavigation[item.slug as keyof typeof serviceNavigation];
+          const { label } = item;
+          const Icon = serviceIcons[item.icon] ?? Layers3;
           return (
             <button key={item.slug} id={`service-tab-${index}`} type="button" role="tab"
               aria-selected={active === index} aria-controls="service-panel" tabIndex={active === index ? 0 : -1}

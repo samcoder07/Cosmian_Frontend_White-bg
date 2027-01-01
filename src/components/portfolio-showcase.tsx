@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { portfolio } from "@/data/site";
-import styles from "./portfolio.module.css";
+import styles from "@/styles/portfolio.module.css";
 
 export function PortfolioGrid({ showLinks = true }: { showLinks?: boolean }) {
   const listRef = useRef<HTMLDivElement>(null);

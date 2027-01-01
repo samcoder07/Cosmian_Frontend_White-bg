@@ -1,0 +1,125 @@
+{
+  "home": "Home",
+  "navigation": "Footer navigation",
+  "contact": {
+    "label": "Contact us",
+    "href": "/contact"
+  },
+  "groups": [
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "label": "Our Team",
+          "href": "/about#team"
+        },
+        {
+          "label": "Our Work",
+          "href": "/portfolio"
+        },
+        {
+          "label": "Careers",
+          "href": "/about#careers"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "Office locations",
+          "href": "/contact#locations"
+        }
+      ]
+    },
+    {
+      "title": "Services",
+      "links": [
+        {
+          "label": "Artificial Intelligence",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "Custom Software",
+          "href": "/services/software-development"
+        },
+        {
+          "label": "Web Development",
+          "href": "/services/software-development"
+        },
+        {
+          "label": "Mobile Development",
+          "href": "/services/mobile-development"
+        },
+        {
+          "label": "SaaS Engineering",
+          "href": "/services/software-development"
+        },
+        {
+          "label": "Cloud & DevOps",
+          "href": "/services/cloud-devops"
+        }
+      ]
+    },
+    {
+      "title": "Industries",
+      "links": [
+        {
+          "label": "Healthcare",
+          "href": "/industries#industry-1"
+        },
+        {
+          "label": "FinTech",
+          "href": "/industries#industry-2"
+        },
+        {
+          "label": "Education",
+          "href": "/industries#industry-3"
+        },
+        {
+          "label": "E-Commerce",
+          "href": "/industries#industry-4"
+        },
+        {
+          "label": "Real Estate",
+          "href": "/industries#industry-5"
+        },
+        {
+          "label": "Enterprise",
+          "href": "/industries#industry-8"
+        }
+      ]
+    },
+    {
+      "title": "Explore",
+      "links": [
+        {
+          "label": "Services",
+          "href": "/services"
+        },
+        {
+          "label": "Solutions",
+          "href": "/solutions"
+        },
+        {
+          "label": "Industries",
+          "href": "/industries"
+        },
+        {
+          "label": "Technologies",
+          "href": "/technologies"
+        },
+        {
+          "label": "UI/UX & Quality",
+          "href": "/services/ui-ux-quality-engineering"
+        }
+      ]
+    }
+  ],
+  "legalLabel": "Legal",
+  "rights": "All rights reserved.",
+  "backToTop": "Back to top"
+}

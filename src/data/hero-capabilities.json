@@ -1,0 +1,22 @@
+[
+  {
+    "name": "AI & Intelligent Automation",
+    "icon": "ai-chip",
+    "service": "ai-development"
+  },
+  {
+    "name": "Web & Mobile Applications",
+    "icon": "code",
+    "service": "mobile-development"
+  },
+  {
+    "name": "Cloud & DevOps",
+    "icon": "cloud",
+    "service": "cloud-devops"
+  },
+  {
+    "name": "Enterprise Software",
+    "icon": "layers",
+    "service": "software-development"
+  }
+]

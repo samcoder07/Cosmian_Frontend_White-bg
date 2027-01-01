@@ -17,7 +17,7 @@ Home, Services and five service detail pages, Solutions, Industries, Portfolio, 
 
 ## Assets and motion
 
-The supplied poster and prototype GIF sit behind a new transparent glass infinity render derived from the user-provided hero reference. The supplied service illustrations appear in the service showcase and AI section, and the supplied mesh and wave SVGs appear in the hero and about sections. The 3×3 storyboard and full-page reference screenshots are not served as page imagery. Brand colors in `src/app/tokens.css` reproduce the supplied token file. Inter is self-hosted with `next/font/local` to keep builds independent of Google Fonts. Motion uses lightweight CSS for hero float, orbit, service marquee, and interaction transitions, with a reduced-motion fallback.
+The supplied poster and prototype GIF sit behind a new transparent glass infinity render derived from the user-provided hero reference. The supplied service illustrations appear in the service showcase and AI section, and the supplied mesh and wave SVGs appear in the hero and about sections. The 3×3 storyboard and full-page reference screenshots are not served as page imagery. Application stylesheets are in `src/styles/`. Brand colors in `src/styles/tokens.css` reproduce the supplied token file. Inter is self-hosted with `next/font/local` to keep builds independent of Google Fonts. Motion uses lightweight CSS for hero float, orbit, service marquee, and interaction transitions, with a reduced-motion fallback.
 
 The Google Cloud, Docker, React, and Node.js marks in the technology strip come from Simple Icons. AWS and Microsoft Azure use text because the available icon library does not contain their approved marks. No partnership is implied.
 

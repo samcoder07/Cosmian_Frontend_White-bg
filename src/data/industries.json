@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Healthcare & Telemedicine",
+    "menu": "Healthcare & Telemedicine",
+    "description": "Digital healthcare platforms, patient management systems, appointment scheduling and healthcare workflow automation.",
+    "icon": "heart",
+    "image": "/assets/industries/industry-healthcare.webp"
+  },
+  {
+    "title": "Banking & FinTech",
+    "menu": "Banking & FinTech",
+    "description": "Digital financial platforms, payment integrations, lending systems, financial dashboards and secure transaction workflows.",
+    "icon": "bank",
+    "image": "/assets/industries/industry-fintech.webp"
+  },
+  {
+    "title": "Education & E-Learning",
+    "menu": "Education & E-Learning",
+    "description": "Learning management systems, student portals, digital classrooms and intelligent learning experiences.",
+    "icon": "book",
+    "image": "/assets/industries/industry-education.webp"
+  },
+  {
+    "title": "E-Commerce & Retail",
+    "menu": "E-Commerce & Retail",
+    "description": "Online marketplaces, commerce platforms, inventory management and order automation.",
+    "icon": "bag",
+    "image": "/assets/industries/industry-ecommerce.webp"
+  },
+  {
+    "title": "Real Estate",
+    "menu": "Real Estate & Property",
+    "description": "Property listing platforms, lead management, property management systems and digital customer experiences.",
+    "icon": "building",
+    "image": "/assets/industries/industry-realestate.webp"
+  },
+  {
+    "title": "HRMS & Workforce Management",
+    "menu": "HRMS & Workforce Management",
+    "description": "Employee management systems, attendance, payroll workflows, recruitment and HR automation.",
+    "icon": "users",
+    "image": "/assets/industries/industry-hrms.webp"
+  },
+  {
+    "title": "Media & Entertainment",
+    "menu": "Media & Entertainment",
+    "description": "Content management platforms, subscription systems and digital media applications.",
+    "icon": "play",
+    "image": "/assets/industries/industry-media.webp"
+  },
+  {
+    "title": "Enterprise & Business Operations",
+    "menu": "Business & Enterprise",
+    "description": "Custom enterprise applications, workflow automation, reporting dashboards and business management systems.",
+    "icon": "layers",
+    "image": "/assets/industries/industry-enterprise.webp"
+  }
+]

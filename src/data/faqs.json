@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What services does COSMIAN TECHNOLOGIES provide?",
+    "answer": "COSMIAN TECHNOLOGIES provides AI development, custom software engineering, web and mobile application development, SaaS product development, cloud solutions, DevOps, UI/UX design and software quality engineering."
+  },
+  {
+    "question": "Does COSMIAN develop custom AI solutions?",
+    "answer": "Yes. We work on custom AI applications, generative AI, RAG systems, AI agents, LLM integrations, chatbots and intelligent workflow automation based on business requirements."
+  },
+  {
+    "question": "Can you develop an application from scratch?",
+    "answer": "Yes. We can support the product journey from requirement discovery and UI/UX design to architecture, development, testing, deployment and ongoing maintenance."
+  },
+  {
+    "question": "Do you work with startups and enterprises?",
+    "answer": "Our solutions are designed for businesses at different stages, including startups, growing organizations and enterprises."
+  },
+  {
+    "question": "Can you integrate AI into an existing application?",
+    "answer": "Yes. We can help integrate AI models, conversational interfaces, RAG capabilities and intelligent automation into existing software, subject to technical feasibility."
+  },
+  {
+    "question": "Which technologies do you work with?",
+    "answer": "Our technology expertise includes React, Next.js, Node.js, NestJS, Python, FastAPI, Java, PostgreSQL, MySQL, MongoDB, Redis, Flutter, AWS, Azure, Docker and Kubernetes."
+  },
+  {
+    "question": "Do you provide cloud and DevOps services?",
+    "answer": "Yes. We support cloud architecture, infrastructure setup, containerization, CI/CD automation, deployment and application monitoring."
+  },
+  {
+    "question": "How do I get started with COSMIAN?",
+    "answer": "Share your idea or project requirements through our contact form. Our team can review your requirements and discuss the next steps."
+  },
+  {
+    "question": "Do you provide ongoing support?",
+    "answer": "Yes. Support and maintenance arrangements can be discussed according to project scope and engagement requirements."
+  },
+  {
+    "question": "How much does software development cost?",
+    "answer": "Pricing depends on features, complexity, technology choices, integrations and delivery requirements. Contact us for a project-specific estimate."
+  }
+]

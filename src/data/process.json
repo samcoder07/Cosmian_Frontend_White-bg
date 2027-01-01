@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Discover",
+    "description": "We map how your users work today and agree on the problem the product needs to solve."
+  },
+  {
+    "title": "Plan & Design",
+    "description": "We turn those findings into user flows, a technical design and a roadmap for the first release."
+  },
+  {
+    "title": "Engineer",
+    "description": "Our engineers build the core workflows and connect them to the systems your team already uses."
+  },
+  {
+    "title": "Test & Validate",
+    "description": "We test the journeys users rely on and check performance and security before release."
+  },
+  {
+    "title": "Deploy & Launch",
+    "description": "We configure the production environment and coordinate the rollout with your team."
+  },
+  {
+    "title": "Support & Scale",
+    "description": "After launch, we maintain the software and use feedback to guide improvements as usage grows."
+  }
+]

@@ -1,17 +1,53 @@
 "use client";
-import { useState, type FormEvent } from "react";
-import { ArrowRight } from "lucide-react";
-import { contactOptions } from "@/data/site";
+
+import type { FormEvent } from "react";
+import { Download, Info } from "lucide-react";
+import { contact, contactOptions } from "@/data/site";
+import styles from "@/styles/contact.module.css";
+
+function downloadDraft(event: FormEvent<HTMLFormElement>) {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const lines = contact.fields
+    .filter(field => data.get(field.name))
+    .map(field => field.label + ": " + data.get(field.name));
+  const file = new Blob([[contact.formTitle, ...lines].join("\n\n")], { type: "text/plain;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(file);
+  link.download = contact.filename;
+  link.click();
+  window.setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
 
 export function ContactForm() {
-  const [state, setState] = useState<"idle"|"loading"|"unavailable">("idle");
-  function submit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const form = e.currentTarget;
-    if (!form.reportValidity()) return;
-    setState("loading");
-    // Integration point: replace with a POST to a verified inquiry API before launch.
-    window.setTimeout(() => setState("unavailable"), 350);
-  }
-  return <form className="contact-form" onSubmit={submit} noValidate={false}><div className="form-grid"><label>Full Name <span>*</span><input name="name" autoComplete="name" required placeholder="Your full name"/></label><label>Work Email <span>*</span><input name="email" type="email" autoComplete="email" required placeholder="you@company.com"/></label><label>Phone Number <span>*</span><input name="phone" type="tel" autoComplete="tel" required placeholder="Your phone number"/></label><label>Company Name <span>*</span><input name="company" autoComplete="organization" required placeholder="Company or organization"/></label><label className="form-full">What Are You Looking For? <span>*</span><select name="service" required defaultValue=""><option value="" disabled>Select a service</option>{contactOptions.map(o => <option key={o}>{o}</option>)}</select></label><label className="form-full">Project Description <span>*</span><textarea name="description" required minLength={10} rows={5} placeholder="Tell us about your project, goals and requirements"/></label><label>Expected Timeline <small>(optional)</small><input name="timeline" placeholder="e.g. 3–6 months"/></label><label>Estimated Budget <small>(optional)</small><input name="budget" placeholder="Your estimated range"/></label></div><button className="button button-primary" disabled={state === "loading"} type="submit">{state === "loading" ? "Checking availability…" : "Send Project Inquiry"}<ArrowRight size={17}/></button>{state === "unavailable" && <p className="form-notice" role="alert">This form is not connected yet, so your inquiry has not been sent. Please try again after COSMIAN publishes its contact details.</p>}</form>;
+  return (
+    <form className={styles.form} method="dialog" onSubmit={downloadDraft} aria-labelledby="inquiry-title" aria-describedby="inquiry-notice">
+      <h3 id="inquiry-title">{contact.formTitle}</h3>
+      <p id="inquiry-notice"><Info size={16} aria-hidden="true" />{contact.notice}</p>
+      <div className={styles.fields}>
+        {contact.fields.map(field => {
+          const props = { name: field.name, required: !field.optional };
+          return (
+            <label key={field.name}>
+              <span>
+                {field.label}
+                {field.optional ? <small> ({contact.optional})</small> : <b aria-hidden="true"> *</b>}
+              </span>
+              {field.type === "select" ? (
+                <select {...props} defaultValue="">
+                  <option value="" disabled>{field.placeholder}</option>
+                  {contactOptions.map(option => <option key={option}>{option}</option>)}
+                </select>
+              ) : field.type === "textarea" ? (
+                <textarea {...props} rows={3} minLength={field.minLength} placeholder={field.placeholder} />
+              ) : (
+                <input {...props} type={field.type} autoComplete={field.autoComplete} placeholder={field.placeholder} />
+              )}
+            </label>
+          );
+        })}
+      </div>
+      <button type="submit"><Download size={18} aria-hidden="true" />{contact.download}</button>
+    </form>
+  );
 }

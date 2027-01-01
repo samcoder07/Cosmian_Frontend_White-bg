@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Business-First Approach",
+    "description": "We understand your objectives before recommending technical solutions.",
+    "label": "Strategy",
+    "icon": "BrainCircuit"
+  },
+  {
+    "title": "Modern Engineering",
+    "description": "We follow maintainable architecture, clean coding practices and modern development workflows.",
+    "label": "Architecture",
+    "icon": "Code2"
+  },
+  {
+    "title": "AI-Driven Innovation",
+    "description": "We help businesses identify opportunities to integrate AI and intelligent automation.",
+    "label": "Applied AI",
+    "icon": "Sparkles"
+  },
+  {
+    "title": "Security & Reliability",
+    "description": "We prioritize application security, data protection and dependable software delivery.",
+    "label": "Security",
+    "icon": "ShieldCheck"
+  },
+  {
+    "title": "Transparent Collaboration",
+    "description": "We maintain clear communication, progress visibility and collaborative decision-making.",
+    "label": "Clarity",
+    "icon": "Handshake"
+  },
+  {
+    "title": "Built to Scale",
+    "description": "We design solutions that can evolve as your products, users and business requirements grow.",
+    "label": "Scalability",
+    "icon": "TrendingUp"
+  }
+]

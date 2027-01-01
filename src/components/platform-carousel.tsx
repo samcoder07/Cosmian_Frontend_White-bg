@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
-import styles from "./hero-ecosystem.module.css";
+import styles from "@/styles/hero-ecosystem.module.css";
 
 const slideDelay = 4000;
 

@@ -1,0 +1,23 @@
+{
+  "label": "Let’s connect",
+  "title": "Let’s talk about",
+  "emphasis": "your project.",
+  "description": "What would you like to build? Start with the problem you want to solve, who it affects and what success looks like for your team.",
+  "locationsTitle": "Our offices",
+  "locations": ["Noida", "Lucknow", "Kanpur", "Gurugram"],
+  "formTitle": "Project inquiry",
+  "notice": "Online submissions are unavailable. Download a draft for your records. No information will be sent.",
+  "download": "Download draft",
+  "filename": "cosmian-project-inquiry.txt",
+  "optional": "optional",
+  "fields": [
+    { "name": "name", "label": "Full name", "placeholder": "Your full name", "type": "text", "autoComplete": "name" },
+    { "name": "email", "label": "Work email", "placeholder": "you@company.com", "type": "email", "autoComplete": "email" },
+    { "name": "phone", "label": "Phone number", "placeholder": "Your phone number", "type": "tel", "autoComplete": "tel" },
+    { "name": "company", "label": "Company name", "placeholder": "Company or organization", "type": "text", "autoComplete": "organization" },
+    { "name": "service", "label": "What do you need?", "placeholder": "Select a service", "type": "select" },
+    { "name": "description", "label": "Project description", "placeholder": "Tell us about your idea, goals and requirements…", "type": "textarea", "minLength": 10 },
+    { "name": "timeline", "label": "Timeline", "placeholder": "e.g. 3–6 months", "type": "text", "optional": true },
+    { "name": "budget", "label": "Budget", "placeholder": "Your estimated range", "type": "text", "optional": true }
+  ]
+}

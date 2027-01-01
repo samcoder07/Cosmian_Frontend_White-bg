@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Fixed-Scope Development",
+    "description": "A clearly defined project scope, milestones and delivery plan.",
+    "best": "Projects with well-defined requirements.",
+    "icon": "Milestone"
+  },
+  {
+    "title": "Dedicated Development Team",
+    "description": "A focused engineering team working closely with your organization.",
+    "best": "Long-term development and continuous product improvement.",
+    "icon": "UsersRound"
+  },
+  {
+    "title": "Team Augmentation",
+    "description": "Extend your existing development team with additional technical expertise.",
+    "best": "Businesses that need specialized skills or additional engineering capacity.",
+    "icon": "UserRoundPlus"
+  },
+  {
+    "title": "Consulting & Technical Partnership",
+    "description": "Get technical guidance for architecture, technology selection, AI adoption and digital transformation.",
+    "best": "Businesses planning new products or modernizing existing systems.",
+    "icon": "Compass"
+  }
+]

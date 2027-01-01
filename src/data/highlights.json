@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Product engineering",
+    "icon": "code",
+    "description": "We design and build web, mobile and enterprise software around the people who use it."
+  },
+  {
+    "title": "Applied AI",
+    "icon": "brain",
+    "description": "We use AI to help teams search documents, automate workflows and make sense of their data."
+  },
+  {
+    "title": "Full product lifecycle",
+    "icon": "layers",
+    "description": "Our team works with you through discovery, design, development, launch and ongoing support."
+  },
+  {
+    "title": "Industry expertise",
+    "icon": "globe",
+    "description": "Our work spans healthcare, financial services, education, retail and enterprise operations."
+  }
+]

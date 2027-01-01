@@ -4,9 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
-import { industries, navigation, serviceMenus, solutions } from "@/data/site";
-
-const dropdownNames = ["Services", "Solutions", "Industries"];
+import { industries, navigation, serviceMenus, solutions, dropdownNames } from "@/data/site";
 
 export function Header() {
   const pathname = usePathname();

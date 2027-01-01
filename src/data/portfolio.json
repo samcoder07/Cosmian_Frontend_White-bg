@@ -1,0 +1,130 @@
+[
+  {
+    "title": "UBTEO",
+    "category": "Real Estate & Brokerage Platform",
+    "tag": "Real Estate",
+    "description": "A modern real estate web platform for residential, commercial, investment, and leasing discovery across Metro Detroit.",
+    "status": "Real project",
+    "image": "/assets/projects/ubteo.webp",
+    "capabilities": [
+      "Property Listings & Search",
+      "Buy, Sell & Leasing Flows",
+      "Pre-Approval Callouts",
+      "Broker Portfolio Showcase"
+    ],
+    "technologies": "React.js, Next.js, Responsive UI",
+    "visual": "realestate"
+  },
+  {
+    "title": "IndiaAI",
+    "category": "National AI Ecosystem Portal",
+    "tag": "AI Ecosystem",
+    "description": "A digital platform highlighting AI innovation programs, research fellowships, compute initiatives, and ecosystem resources.",
+    "status": "Featured project",
+    "image": "/assets/projects/indiaai.webp",
+    "capabilities": [
+      "Fellowship Discovery & CTAs",
+      "Ecosystem & Sector Navigation",
+      "Structured Resource Hub",
+      "Multi-Pillar Content Portal"
+    ],
+    "technologies": "Web Platform, CMS Architecture, Responsive Design",
+    "visual": "ai"
+  },
+  {
+    "title": "AIMS2Health",
+    "category": "Healthcare & Telemedicine Platform",
+    "tag": "HealthTech",
+    "description": "A patient-centric telemedicine platform simplifying doctor consultations, second opinions, family management, and appointment scheduling.",
+    "status": "Real project",
+    "image": "/assets/projects/aims2health.webp",
+    "capabilities": [
+      "Patient & Doctor Portals",
+      "Appointment Scheduling",
+      "Online Payment Integration",
+      "Video Consultation Workflow"
+    ],
+    "technologies": "React.js, Node.js, Express.js, MySQL, Razorpay, Zoom Integration",
+    "visual": "health"
+  },
+  {
+    "title": "Times Drive",
+    "category": "Automotive Media & Web Stories",
+    "tag": "Media",
+    "description": "A high-engagement automotive storytelling platform built for fast photo stories, vehicle comparisons, and video discovery.",
+    "status": "Featured project",
+    "image": "/assets/projects/timesdrive.webp",
+    "capabilities": [
+      "Interactive Web Stories",
+      "Video Feed Integration",
+      "Category Navigation",
+      "Dark-Mode Editorial UI"
+    ],
+    "technologies": "Modern Frontend, Media CMS, Performance Optimization",
+    "visual": "media"
+  },
+  {
+    "title": "PowerFiling",
+    "category": "FinTech & Tax Filing Platform",
+    "tag": "FinTech",
+    "description": "An online income tax filing platform streamlining ITR preparation, CA-reviewed returns, and compliance tracking for taxpayers.",
+    "status": "Featured project",
+    "image": "/assets/projects/powerfiling.webp",
+    "capabilities": [
+      "Guided ITR Filing Flow",
+      "Return Summary Dashboard",
+      "Category-Based Filing Services",
+      "Secure Compliance UX"
+    ],
+    "technologies": "Web Application, Dashboard UI, Workflow Automation",
+    "visual": "tax"
+  },
+  {
+    "title": "Brevettidon",
+    "category": "BizTech Value Creation Exchange",
+    "tag": "Enterprise",
+    "description": "A corporate advisory and technology sourcing platform showcasing digital twin operating models, offerings, and industry experience.",
+    "status": "Real project",
+    "image": "/assets/projects/brevittidon.webp",
+    "capabilities": [
+      "Enterprise Service Architecture",
+      "Leadership & Testimonials",
+      "Industry Experience Showcase",
+      "Lead Inquiry Flows"
+    ],
+    "technologies": "Custom Web Platform, Responsive Frontend",
+    "visual": "enterprise"
+  },
+  {
+    "title": "Sashakti",
+    "category": "Women Empowerment & E-Learning",
+    "tag": "EdTech",
+    "description": "An inclusive multilingual platform enabling skill education, structured courses, community forums, and economic empowerment programs.",
+    "status": "Real project",
+    "image": "/assets/projects/sashakti.webp",
+    "capabilities": [
+      "Course & Learning Modules",
+      "Multilingual Support",
+      "Community Forum",
+      "Program Onboarding"
+    ],
+    "technologies": "Web Platform, Learning Workflows, Responsive UI",
+    "visual": "edtech"
+  },
+  {
+    "title": "CREDIN",
+    "category": "Agri-FinTech & Cattle Finance",
+    "tag": "Agri-FinTech",
+    "description": "A simple, accessible lending and embedded cattle insurance platform designed to help dairy farmers grow their herds and income.",
+    "status": "Real project",
+    "image": "/assets/projects/credin.webp",
+    "capabilities": [
+      "Cattle Loan Onboarding",
+      "Embedded Insurance Flows",
+      "Mobile App Promotion",
+      "Clear Farmer-First UX"
+    ],
+    "technologies": "Web Application, Responsive UI, FinTech Workflows",
+    "visual": "fintech"
+  }
+]

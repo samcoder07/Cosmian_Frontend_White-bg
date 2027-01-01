@@ -1,0 +1,62 @@
+{
+  "about": {
+    "title": "About Us",
+    "description": "Learn about COSMIAN TECHNOLOGIES and our approach to intelligent digital products.",
+    "alternates": {
+      "canonical": "/about"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Insights from COSMIAN TECHNOLOGIES.",
+    "alternates": {
+      "canonical": "/blog"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Tell COSMIAN about your business challenge, product idea or technology requirements.",
+    "alternates": {
+      "canonical": "/contact"
+    }
+  },
+  "industries": {
+    "title": "Industries",
+    "description": "Technology solutions built around healthcare, finance, education and more.",
+    "alternates": {
+      "canonical": "/industries"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "description": "Selected software products and platform concepts from COSMIAN TECHNOLOGIES.",
+    "alternates": {
+      "canonical": "/portfolio"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "description": "AI innovation, software engineering and cloud technologies for digital products.",
+    "alternates": {
+      "canonical": "/services"
+    }
+  },
+  "solutions": {
+    "title": "Solutions",
+    "description": "AI-powered business, enterprise and digital transformation solutions.",
+    "alternates": {
+      "canonical": "/solutions"
+    }
+  },
+  "technologies": {
+    "title": "Technologies",
+    "description": "Explore COSMIAN's AI, web, backend, mobile, data and cloud technology expertise.",
+    "alternates": {
+      "canonical": "/technologies"
+    }
+  },
+  "home": {
+    "default": "COSMIAN TECHNOLOGIES | Think Beyond. Build Beyond.",
+    "template": "%s | COSMIAN TECHNOLOGIES"
+  }
+}

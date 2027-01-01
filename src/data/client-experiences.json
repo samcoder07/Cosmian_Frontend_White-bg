@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Collaboration",
+    "icon": "Handshake",
+    "text": "We start with your users and the problems they face. Together, we decide what to build first and review working software as it takes shape."
+  },
+  {
+    "title": "Transparency",
+    "icon": "MessagesSquare",
+    "text": "We show you what’s ready, what’s next and where we need your input. When priorities change, we explain how each option affects your timeline."
+  },
+  {
+    "title": "Delivery",
+    "icon": "Rocket",
+    "text": "We agree on milestones with you, test each release and stay involved after launch to monitor performance and plan improvements."
+  }
+]

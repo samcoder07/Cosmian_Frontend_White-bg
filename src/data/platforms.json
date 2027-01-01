@@ -1,0 +1,24 @@
+[
+  {
+    "name": "AWS"
+  },
+  {
+    "name": "Google Cloud",
+    "icon": "googlecloud"
+  },
+  {
+    "name": "Microsoft Azure"
+  },
+  {
+    "name": "Docker",
+    "icon": "docker"
+  },
+  {
+    "name": "React",
+    "icon": "react"
+  },
+  {
+    "name": "Node.js",
+    "icon": "nodedotjs"
+  }
+]

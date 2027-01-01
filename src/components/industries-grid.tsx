@@ -5,18 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { industries } from "@/data/site";
-import styles from "./industries.module.css";
-
-const industryImages: Record<string, string> = {
-  heart: "/assets/industries/industry-healthcare.webp",
-  bank: "/assets/industries/industry-fintech.webp",
-  book: "/assets/industries/industry-education.webp",
-  bag: "/assets/industries/industry-ecommerce.webp",
-  building: "/assets/industries/industry-realestate.webp",
-  users: "/assets/industries/industry-hrms.webp",
-  play: "/assets/industries/industry-media.webp",
-  layers: "/assets/industries/industry-enterprise.webp",
-};
+import styles from "@/styles/industries.module.css";
 
 export function IndustriesGrid() {
   const [active, setActive] = useState(0);
@@ -42,7 +31,7 @@ export function IndustriesGrid() {
     <div className={styles.accordion} role="tablist" aria-label="Industries we serve">
       {industries.map((item, i) => {
         const isActive = active === i;
-        const imageSrc = industryImages[item.icon] ?? "/assets/industries/industry-enterprise.webp";
+        const imageSrc = item.image;
 
         return (
           <div
