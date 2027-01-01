@@ -1,6 +1,6 @@
 .section {
-  background: #f4f8f7;
-  border-block: 1px solid #dfebe8;
+  background: var(--panel, #f4f8f7);
+  border-block: 1px solid var(--line, #dfebe8);
 }
 .heading {
   margin: 0 0 clamp(24px, 3vw, 44px);
@@ -38,7 +38,7 @@
 }
 .founded span { font-size: .93rem; color: #cdf0e8; }
 .founded strong { font-size: clamp(4.3rem, 7vw, 8rem); letter-spacing: -.075em; line-height: 1.08; }
-.fact { background: white; border: 1px solid #dce7e4; }
+.fact { background: var(--panel, white); border: 1px solid var(--line, #dce7e4); }
 .fact h3 { font-size: clamp(1.15rem, 1.6vw, 1.55rem); margin: 18px 0 8px; }
 .fact p { margin: 0; max-width: 45ch; font-size: .94rem; }
 @media (prefers-reduced-motion: no-preference) {

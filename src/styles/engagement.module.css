@@ -2,8 +2,8 @@
   position: relative;
   overflow: hidden;
   padding: clamp(72px, 8vw, 128px) 0;
-  background: radial-gradient(ellipse at bottom left, #e4faf6, transparent 58%), #fff;
-  border-bottom: 1px solid #dfece9;
+  background: radial-gradient(ellipse at bottom left, var(--tint, #e4faf6), transparent 58%), var(--page, #fff);
+  border-bottom: 1px solid var(--line, #dfece9);
 }
 
 .wave {
@@ -56,7 +56,7 @@
 
 .intro em {
   display: block;
-  color: #087974;
+  color: var(--accent, #087974);
   font: italic 1.06em Georgia, serif;
 }
 
@@ -85,8 +85,8 @@
 
 .list details {
   border-radius: 18px;
-  border: 1px solid #dae7ea;
-  background: white;
+  border: 1px solid var(--line, #dae7ea);
+  background: var(--panel, white);
 }
 
 .list details + details {
@@ -98,7 +98,7 @@
 }
 
 .list details[open] {
-  background: linear-gradient(110deg, #effbf8, #f5faff);
+  background: linear-gradient(110deg, var(--tint, #effbf8), var(--raised, #f5faff));
   box-shadow: 0 12px 30px #14566c0c;
 }
 
@@ -130,13 +130,13 @@
 .icon, .toggle {
   display: grid;
   place-items: center;
-  color: #087974;
+  color: var(--accent, #087974);
 }
 
 .icon {
   height: var(--size);
   border-radius: 13px;
-  background: #edf8f7;
+  background: var(--raised, #edf8f7);
 }
 
 .list [open] .icon {
@@ -168,12 +168,12 @@
 .copy p + p {
   margin-top: 16px;
   padding-top: 14px;
-  border-top: 1px solid #cee5e5;
+  border-top: 1px solid var(--line, #cee5e5);
 }
 
 .copy strong {
   display: block;
-  color: #08746d;
+  color: var(--accent, #08746d);
   font-size: .69rem;
   text-transform: uppercase;
   letter-spacing: .13em;

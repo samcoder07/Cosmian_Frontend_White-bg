@@ -5,10 +5,11 @@ Edit the JSON file for the section you want to change. Save files as UTF-8 and k
 | Area | Files |
 | --- | --- |
 | Site identity and menus | `brand.json`, `navigation.json`, `dropdown-names.json`, `service-menus.json`, `footer.json` |
-| Hero and company overview | `hero-capabilities.json`, `platforms.json`, `principles.json`, `highlights.json`, `process.json` |
-| Services and solutions | `services.json`, `solutions.json`, `ai-capabilities.json` |
-| Industries and work | `industries.json`, `portfolio.json` |
-| Technology showcase | `technologies.json`, `marquee-row-a.json`, `marquee-row-b.json`, `marquee-row-c.json` |
+| Hero and company overview | `about-page.json`, `hero-capabilities.json`, `platforms.json`, `principles.json`, `highlights.json`, `process.json` |
+| Services and solutions | `services.json`, `service-pages.json`, `solutions.json` (page copy, menu titles and example workflows), `ai-capabilities.json` |
+| Industries | `industries.json`, `industry-page.json` (featured sectors, workflows and links) |
+| Our work | `portfolio.json` (projects), `portfolio-page.json` (headings and controls) |
+| Technology directory and homepage showcase | `technology-page.json`, `technologies.json`, `marquee-row-a.json`, `marquee-row-b.json`, `marquee-row-c.json` |
 | Why Cosmian | `why-cosmian.json`, `featured-proofs.json` |
 | Work with us | `work-with-us.json` |
 | Engineering excellence | `engineering-excellence.json` |

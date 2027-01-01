@@ -1,5 +1,5 @@
 .section {
-  background: linear-gradient(110deg, #f5faf9, #fff 50%);
+  background: linear-gradient(110deg, var(--panel, #f5faf9), var(--page, #fff) 50%);
 }
 .layout {
   display: grid;
@@ -19,7 +19,7 @@
   letter-spacing: -.055em;
   text-wrap: balance;
 }
-.intro em { font-family: Georgia, serif; font-weight: 400; color: #0a716f; }
+.intro em { font-family: Georgia, serif; font-weight: 400; color: var(--accent, #0a716f); }
 .intro p { max-width: 43ch; margin: 0 0 26px; }
 .timeline {
   --marker: 42px;
@@ -40,22 +40,22 @@
   top: var(--marker);
   bottom: 0;
   width: 1px;
-  background: #bdd5d3;
+  background: var(--tint, #bdd5d3);
 }
 .marker {
   display: grid;
   place-items: center;
   width: var(--marker);
   height: var(--marker);
-  border: 1px solid #c1d9d6;
+  border: 1px solid var(--line, #c1d9d6);
   border-radius: 50%;
-  background: #f1f8f7;
-  color: #145d60;
+  background: var(--raised, #f1f8f7);
+  color: var(--accent, #145d60);
   font: 600 .81rem ui-monospace, monospace;
 }
 .timeline li:first-child .marker { background: #145d60; color: white; border-color: #145d60; }
 .detail { padding: 6px 0 clamp(22px, 2.5vw, 38px); }
-.timeline li + li .detail { border-top: 1px solid #dce8e6; }
+.timeline li + li .detail { border-top: 1px solid var(--line, #dce8e6); }
 .detail h3 { margin: 0 0 6px; font-size: clamp(1.2rem, 1.6vw, 1.55rem); }
 .detail p { margin: 0; max-width: 57ch; font-size: .96rem; }
 .timeline li:last-child .detail { padding-bottom: 0; }

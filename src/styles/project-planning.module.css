@@ -1,6 +1,6 @@
 .section {
   padding: clamp(70px, 7.5vw, 120px) 0;
-  background: white;
+  background: var(--page, white);
   color: var(--cosmian-navy);
 }
 
@@ -34,7 +34,7 @@
 
 .intro em {
   display: block;
-  color: #087974;
+  color: var(--accent, #087974);
   font: italic 1.06em Georgia, serif;
 }
 
@@ -57,17 +57,17 @@
   grid-template-columns: auto 1fr auto;
   gap: 20px;
   padding: 18px 22px;
-  border: 1px solid #dfe8ec;
+  border: 1px solid var(--line, #dfe8ec);
   border-radius: 15px;
   cursor: pointer;
-  color: #087974;
+  color: var(--accent, #087974);
 }
 
 .options label:hover { border-color: #85c9c2; }
 .options label:focus-within { outline: 2px solid var(--cosmian-blue); outline-offset: 2px; }
 
 .options label:has(:checked) {
-  background: #effbf8;
+  background: var(--tint-active, #effbf8);
   border-color: #38af9f;
 }
 
@@ -89,7 +89,7 @@
   margin: 0;
   width: 18px;
   height: 18px;
-  accent-color: #087974;
+  accent-color: var(--accent, #087974);
   cursor: pointer;
 }
 

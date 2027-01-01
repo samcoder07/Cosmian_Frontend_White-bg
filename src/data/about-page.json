@@ -1,0 +1,42 @@
+{
+  "label": "About Cosmian",
+  "title": "Think Beyond.",
+  "emphasis": "Build Beyond.",
+  "intro": "Cosmian Technologies brings designers, software engineers and AI specialists together to build digital products for startups and enterprises.",
+  "image": "/assets/illustrations/about-cosmian-team.webp",
+  "imageAlt": "A team reviewing product designs and workflows together",
+  "established": "Established",
+  "year": "2023",
+  "work": "Explore our work",
+  "teamLink": "Meet the team",
+  "overview": "Cosmian at a glance",
+  "services": "Service areas",
+  "industries": "Industries served",
+  "projects": "Featured projects",
+  "offices": "Office locations",
+  "team": {
+    "label": "Our team",
+    "title": "One team from",
+    "emphasis": "idea to launch.",
+    "description": "We start by asking what your product should make easier for the people using it. Designers map the journey, engineers connect the systems behind it, and AI specialists identify where automation can help.",
+    "followUp": "You review working software as we build. After launch, we use feedback from your team and customers to decide what to improve next.",
+    "link": "Explore our services"
+  },
+  "approach": {
+    "label": "Inside Cosmian",
+    "title": "How we",
+    "emphasis": "work together.",
+    "process": "Our process",
+    "quality": "Engineering quality",
+    "reasons": "Why Cosmian"
+  },
+  "careers": {
+    "label": "Careers",
+    "title": "Working at",
+    "emphasis": "Cosmian.",
+    "description": "Our work spans product design, software engineering, AI and cloud infrastructure.",
+    "status": "No open roles are listed right now.",
+    "link": "Explore our technologies"
+  },
+  "locationsLink": "View office locations"
+}

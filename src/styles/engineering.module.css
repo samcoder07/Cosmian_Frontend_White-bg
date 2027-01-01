@@ -1,6 +1,6 @@
 .section {
   padding: clamp(68px, 7vw, 112px) 0;
-  background: white;
+  background: var(--page, white);
   color: var(--cosmian-navy);
   text-align: center;
 }
@@ -38,7 +38,7 @@
 }
 
 .section em {
-  color: #087974;
+  color: var(--accent, #087974);
   font: italic 1.06em Georgia, serif;
   white-space: nowrap;
 }
@@ -57,14 +57,14 @@
   grid-template-columns: repeat(3, 1fr);
   margin-top: clamp(34px, 4vw, 64px);
   gap: 1px;
-  background: #dcebea;
-  border-block: 1px solid #dcebea;
+  background: var(--line, #dcebea);
+  border-block: 1px solid var(--line, #dcebea);
 }
 
 .grid article {
   position: relative;
   padding: 28px 20px 36px;
-  background: radial-gradient(ellipse 125px 75px at 50% 70px, #def8f5, transparent), white;
+  background: radial-gradient(ellipse 125px 75px at 50% 70px, var(--tint, #def8f5), transparent), var(--panel, white);
 }
 
 .grid article::before {

@@ -13,7 +13,7 @@ Open <http://localhost:3000>. For production verification, run `npm.cmd run lint
 
 ## Pages
 
-Home, Services and five service detail pages, Solutions, Industries, Portfolio, Technologies, About Us, Blog, Contact Us, and three pending legal document routes. The homepage follows the approved content order. The reviews and recognition section is omitted because the source contains no verified evidence. The testimonial section displays only the approved collaboration statement.
+Home, Services and five service detail pages, Solutions, Industries, Portfolio, Technologies, About Us, Contact Us, and three pending legal document routes. The homepage follows the approved content order. The reviews and recognition section is omitted because the source contains no verified evidence. The testimonial section displays only the approved collaboration statement.
 
 ## Assets and motion
 

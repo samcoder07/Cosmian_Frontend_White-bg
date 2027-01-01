@@ -1,0 +1,55 @@
+{
+  "label": "Industries we serve",
+  "title": "Technology built for",
+  "emphasis": "your industry.",
+  "description": "A clinic booking a visit and a retailer filling an order need different tools. Explore how we design software around the work your teams and customers do every day.",
+  "contact": "Discuss your project",
+  "browse": "Explore industries",
+  "featured": ["building", "heart", "play"],
+  "featuredLabel": "Featured industries",
+  "directory": "Jump to an industry",
+  "example": "Example workflow",
+  "viewProject": "View project",
+  "sectors": {
+    "heart": {
+      "label": "Healthcare",
+      "workflow": "A patient selects a doctor and books a video visit. The clinic sees the booking in its schedule, and the patient receives a reminder with a link to join.",
+      "project": "AIMS2Health"
+    },
+    "bank": {
+      "label": "FinTech",
+      "workflow": "A taxpayer uploads income documents and tracks a return. A reviewer flags missing information, checks the figures and sends the return back for approval.",
+      "project": "PowerFiling"
+    },
+    "book": {
+      "label": "Education",
+      "workflow": "A learner joins a course, completes lessons and submits assignments. Instructors see progress across the class and can follow up with individual learners.",
+      "project": "Sashakti"
+    },
+    "bag": {
+      "label": "Retail",
+      "workflow": "A customer orders online for in-store pickup. The system reserves stock, sends the order to store staff and notifies the customer when it’s ready.",
+      "service": "software-development"
+    },
+    "building": {
+      "label": "Real estate",
+      "workflow": "A buyer saves a property and requests a viewing. The agent receives the inquiry alongside the listing, confirms a time and records the next step.",
+      "project": "UBTEO"
+    },
+    "users": {
+      "label": "Workforce",
+      "workflow": "An employee requests time off. The manager checks team availability and approves the request, updating the shared calendar and payroll records.",
+      "service": "software-development"
+    },
+    "play": {
+      "label": "Media",
+      "workflow": "An editor prepares a story, adds video and schedules publication. The same material appears in the website feed and mobile app with layouts suited to each screen.",
+      "project": "Times Drive"
+    },
+    "layers": {
+      "label": "Enterprise",
+      "workflow": "A regional team submits a purchase request. It goes to the appropriate budget owner, then to procurement, with each approval recorded for reporting.",
+      "service": "software-development"
+    }
+  }
+}

@@ -3,8 +3,28 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
 import { industries, navigation, serviceMenus, solutions, dropdownNames } from "@/data/site";
+
+function ThemeToggle() {
+  function toggle() {
+    const root = document.documentElement;
+    const theme = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = theme;
+    try {
+      localStorage.setItem("cosmian-theme", theme);
+    } catch {
+      // The current page can still switch themes when storage is disabled.
+    }
+  }
+
+  return (
+    <button className="theme-toggle" type="button" onClick={toggle}>
+      <span className="to-dark" title="Switch to dark mode"><Moon size={19} aria-hidden="true" /><span>Switch to dark mode</span></span>
+      <span className="to-light" title="Switch to light mode"><Sun size={20} aria-hidden="true" /><span>Switch to light mode</span></span>
+    </button>
+  );
+}
 
 export function Header() {
   const pathname = usePathname();
@@ -36,6 +56,7 @@ export function Header() {
           <Link className="mega-cta" href="/contact">Discuss Your Project <ArrowUpRight size={16}/></Link>
         </div>}
       </nav>
+      <ThemeToggle />
       <Link className="button button-primary header-cta" href="/contact">Let&apos;s Talk <ArrowUpRight size={17}/></Link>
       <button className="mobile-toggle" aria-label={mobile ? "Close menu" : "Open menu"} aria-expanded={mobile} onClick={() => setMobile(!mobile)}>{mobile ? <X/> : <Menu/>}</button>
     </div>

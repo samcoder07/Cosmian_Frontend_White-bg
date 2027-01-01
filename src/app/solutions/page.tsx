@@ -1,13 +1,17 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Cloud, Code2, Cpu, Workflow } from "lucide-react";
-import { solutions } from "@/data/site";
-import { DetailCTA } from "@/components/inner";
+import { ArrowDown, ArrowRight, ArrowUpRight, BrainCircuit, Building2, Cloud, Code2, Cpu, Database, Layers3, MessagesSquare, Workflow, type LucideIcon } from "lucide-react";
+import { services } from "@/data/site";
+import copy from "@/data/solutions.json";
+import { SolutionIndex } from "@/components/solution-index";
+import { ServiceClosing } from "@/components/service-pages";
 import styles from "@/styles/solutions.module.css";
 
 import pageMetadata from "@/data/metadata.json";
 
 export const metadata: Metadata = pageMetadata.solutions;
+
+const icons: Record<string, LucideIcon> = { BrainCircuit, Building2, Layers3, Workflow, Database, Cloud, MessagesSquare };
 
 function SolutionStack() {
   return (
@@ -68,29 +72,52 @@ export default function SolutionsPage() {
       <section className={styles.hero}>
         <div className={`container ${styles.layout}`}>
           <div className={styles.copy}>
-            <span className="eyebrow">Solutions</span>
-            <h1>Technology shaped around your <span>next challenge.</span></h1>
-            <p>Explore practical ways to apply AI, software and product engineering to your business goals.</p>
+            <span className="eyebrow">{copy.label}</span>
+            <h1>{copy.title} <em>{copy.emphasis}</em></h1>
+            <p>{copy.description}</p>
             <div className={styles.actions}>
-              <Link className="button button-primary" href="/contact">Let&apos;s discuss your project <ArrowUpRight size={18} /></Link>
-              <a href="#solutions">Explore solutions <ArrowDown size={17} /></a>
+              <Link className="button button-primary" href="/contact">{copy.contact}<ArrowUpRight size={18} /></Link>
+              <a href="#solutions">{copy.browse}<ArrowDown size={17} /></a>
             </div>
           </div>
           <SolutionStack />
         </div>
       </section>
-      <section className={`section ${styles.list}`} id="solutions">
-        <div className="container editorial-list">
-          {solutions.map((s, i) => (
-            <article id={`solution-${i + 1}`} key={s}>
-              <span>0{i + 1}</span>
-              <h2>{s}</h2>
-              <p>Talk with COSMIAN about a solution designed around your requirements and existing systems.</p>
-            </article>
-          ))}
+      <section className={`container ${styles.list}`} id="solutions">
+        <SolutionIndex label={copy.navigation} names={copy.items.map(item => item.short)} />
+        <div>
+          {copy.items.map((item, index) => {
+            const Icon = icons[item.icon] ?? Workflow;
+            const service = services.find(entry => entry.slug === item.service);
+            return (
+              <article className={styles.solution} key={item.title} id={`solution-${index + 1}`}>
+                <div className={styles.heading}>
+                  <span><Icon size={28} strokeWidth={1.6} aria-hidden="true" /></span>
+                  <h2>{item.title}</h2>
+                </div>
+                <p>{item.description}</p>
+                <div className={styles.workflow}>
+                  <span>{copy.example}</span>
+                  <ol>
+                    {item.steps.map((step, i) => (
+                      <li key={step}>
+                        {i > 0 && <ArrowRight size={17} aria-hidden="true" />}
+                        {step}
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+                {service && (
+                  <Link className={styles.explore} href={`/services/${service.slug}`}>
+                    {service.cta}<ArrowUpRight size={17} aria-hidden="true" />
+                  </Link>
+                )}
+              </article>
+            );
+          })}
         </div>
       </section>
-      <DetailCTA />
+      <ServiceClosing />
     </>
   );
 }

@@ -1,7 +1,8 @@
 export { default as brand } from "./brand.json";
 export { default as navigation } from "./navigation.json";
 export { default as serviceMenus } from "./service-menus.json";
-export { default as solutions } from "./solutions.json";
+import solutionPage from "./solutions.json";
+export const solutions = solutionPage.items.map(item => item.title);
 export { default as principles } from "./principles.json";
 export { default as highlights } from "./highlights.json";
 export { default as process } from "./process.json";

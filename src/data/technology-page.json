@@ -1,0 +1,29 @@
+{
+  "label": "Our technology expertise",
+  "title": "The right tools",
+  "emphasis": "for your product.",
+  "intro": "We choose technologies around what your product needs to do, how it connects to your existing systems and who will maintain it after launch.",
+  "browse": "Explore technologies",
+  "contact": "Discuss your project",
+  "example": {
+    "project": "AIMS2Health",
+    "file": "technology.ts",
+    "label": "Project spotlight",
+    "link": "View project",
+    "layers": {
+      "frontend": "React.js",
+      "backend": "Node.js",
+      "database": "MySQL",
+      "payments": "Razorpay",
+      "video": "Zoom"
+    }
+  },
+  "directory": "Technology directory",
+  "search": "Search technologies or categories",
+  "clear": "Clear search",
+  "empty": "No matching technologies. Try a tool like Python or a category like Cloud.",
+  "singular": "technology",
+  "plural": "technologies",
+  "category": "category",
+  "categories": "categories"
+}

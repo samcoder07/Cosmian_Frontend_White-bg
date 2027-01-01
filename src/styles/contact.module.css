@@ -1,5 +1,5 @@
 .section {
-  background: radial-gradient(ellipse at 22% 60%, #e4faf6, transparent 48%), linear-gradient(135deg, white, #f3f9fc);
+  background: radial-gradient(ellipse at 22% 60%, var(--tint, #e4faf6), transparent 48%), linear-gradient(135deg, var(--page, white), var(--panel, #f3f9fc));
   padding: clamp(64px, 6vw, 100px) 0;
   scroll-margin-top: 96px;
 }
@@ -41,7 +41,7 @@
 
 .heading em {
   display: block;
-  color: #087974;
+  color: var(--accent, #087974);
   font: italic 1.06em Georgia, serif;
 }
 
@@ -64,7 +64,7 @@
 
 .offices {
   padding: 24px 0 20px;
-  border-top: 1px solid #cfe6e6;
+  border-top: 1px solid var(--line, #cfe6e6);
   scroll-margin-top: 120px;
 }
 
@@ -94,9 +94,9 @@
 .form {
   grid-area: 1 / 2 / 3 / 3;
   padding: clamp(24px, 2.8vw, 46px);
-  border: 1px solid #d9e8eb;
+  border: 1px solid var(--line, #d9e8eb);
   border-radius: 26px;
-  background: white;
+  background: var(--panel, white);
   box-shadow: 0 20px 56px #1039630c, 0 4px 12px #0c526805;
 }
 
@@ -110,13 +110,13 @@
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  color: #475d72;
+  color: var(--muted-ink, #475d72);
   font-size: .875rem;
   line-height: 1.5;
   margin: 12px 0 24px;
 }
 
-.form p svg { flex: none; color: #087974; margin-top: 2px; }
+.form p svg { flex: none; color: var(--accent, #087974); margin-top: 2px; }
 
 .fields {
   display: grid;
@@ -132,16 +132,16 @@
 }
 
 .fields label:has(select, textarea) { grid-column: 1 / -1; }
-.fields b { color: #087974; }
+.fields b { color: var(--accent, #087974); }
 .fields small { color: var(--cosmian-slate); font-weight: 450; }
 
 .fields :is(input, select, textarea) {
   min-width: 0;
   width: 100%;
   padding: 12px 14px;
-  border: 1px solid #d5e2e7;
+  border: 1px solid var(--line, #d5e2e7);
   border-radius: 10px;
-  background: #f9fbfc;
+  background: var(--raised, #f9fbfc);
   color: var(--cosmian-navy);
   font-family: inherit;
   font-weight: 400;
@@ -150,11 +150,11 @@
 }
 
 .fields textarea { resize: vertical; min-height: 94px; }
-.fields ::placeholder, .fields select:invalid { color: #627384; opacity: 1; }
+.fields ::placeholder, .fields select:invalid { color: var(--muted-ink, #627384); opacity: 1; }
 .fields :is(input, select, textarea):focus {
-  outline: 2px solid #087974;
+  outline: 2px solid var(--accent, #087974);
   outline-offset: 1px;
-  background: white;
+  background: var(--panel, white);
 }
 
 .form button {
@@ -179,7 +179,7 @@
     transition: background-color .22s, box-shadow .22s, transform .22s;
   }
   .form button:hover { transform: translateY(-2px); box-shadow: 0 9px 20px #08797433; }
-  .fields label:focus-within { color: #087974; }
+  .fields label:focus-within { color: var(--accent, #087974); }
   @supports (animation-timeline: view()) {
     .messages, .dots circle {
       animation: rise ease-out both;

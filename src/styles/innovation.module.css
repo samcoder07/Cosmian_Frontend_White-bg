@@ -1,6 +1,6 @@
 .section {
-  background: linear-gradient(155deg, #fff 10%, #f1f8f6);
-  border-block: 1px solid #deebe8;
+  background: linear-gradient(155deg, var(--page, #fff) 10%, var(--panel, #f1f8f6));
+  border-block: 1px solid var(--line, #deebe8);
 }
 .intro {
   display: grid;
@@ -17,7 +17,7 @@
   line-height: 1.01;
   text-wrap: balance;
 }
-.intro em { color: #097575; font: italic 1.035em Georgia, serif; }
+.intro em { color: var(--accent, #097575); font: italic 1.035em Georgia, serif; }
 .intro p { max-width: 42ch; margin: 0; }
 .layout {
   display: grid;
@@ -83,23 +83,23 @@
 .flow strong, .flow small { display: block; }
 .flow strong { font-size: .89rem; }
 .flow small { color: #c6dcdb; font-size: .77rem; line-height: 1.5; margin-top: .25rem; }
-.item { border: 1px solid #dae7e3; border-radius: 14px; background: #fff; padding-inline: 1rem; }
+.item { border: 1px solid var(--line, #dae7e3); border-radius: 14px; background: var(--panel, #fff); padding-inline: 1rem; }
 .item + .item { margin-top: .5rem; }
-.item[open] { border-color: #95c8ba; background: linear-gradient(110deg, #eff9f4, white); }
+.item[open] { border-color: #95c8ba; background: linear-gradient(110deg, var(--tint, #eff9f4), var(--panel, white)); }
 .item summary {
   cursor: pointer; display: flex; align-items: center; gap: .85rem;
-  padding: 1.1rem .2rem; color: #183941;
+  padding: 1.1rem .2rem; color: var(--ink, #183941);
 }
 .item summary::-webkit-details-marker { display: none; }
-.item summary:focus-visible { outline: 2px solid #087974; outline-offset: 2px; }
+.item summary:focus-visible { outline: 2px solid var(--accent, #087974); outline-offset: 2px; }
 .item h3 { margin: 0; font-size: clamp(1rem, 1.55vw, 1.25rem); letter-spacing: -.03em; }
-.item summary svg { flex: none; color: #087974; }
+.item summary svg { flex: none; color: var(--accent, #087974); }
 .item summary svg:last-child { margin-left: auto; }
 .item[open] summary svg:last-child { rotate: 180deg; }
 .answer { padding: 0 .8rem 1.2rem 2.4rem; }
 .answer p { font-size: .9rem; margin: 0; }
 .answer p + p { border-left: 2px solid #77bbaa; padding-left: .8rem; margin-top: .75rem; }
-.answer strong { display: block; color: #216c65; font-size: .75rem; }
+.answer strong { display: block; color: var(--accent, #216c65); font-size: .75rem; }
 .offerings > a { margin-top: 1.45rem; }
 @media (max-width: 760px) {
   .intro, .layout { grid-template-columns: 1fr; }

@@ -1,8 +1,8 @@
 .section {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, #ffffff 0%, #f4faf9 100%);
-  border-bottom: 1px solid #dfece9;
+  background: linear-gradient(180deg, var(--page, #ffffff) 0%, var(--panel, #f4faf9) 100%);
+  border-bottom: 1px solid var(--line, #dfece9);
   padding: clamp(76px, 8.5vw, 120px) 0;
 }
 
@@ -41,7 +41,7 @@
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  color: #0877b9;
+  color: var(--link, #0877b9);
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.18em;
@@ -60,7 +60,7 @@
 }
 
 .intro em {
-  color: #087974;
+  color: var(--accent, #087974);
   font: italic 1.04em Georgia, serif;
 }
 
@@ -87,13 +87,13 @@
   border-bottom: 1px solid #96ccc2;
   font-size: 0.86rem;
   font-weight: 700;
-  color: #087974;
+  color: var(--accent, #087974);
   transition: gap 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .introLink:hover {
   gap: 12px;
-  color: #0877b9;
+  color: var(--link, #0877b9);
   border-color: #0877b9;
 }
 
@@ -112,8 +112,8 @@
   flex-direction: column;
   padding: clamp(26px, 2.8vw, 34px);
   border-radius: 22px;
-  border: 1px solid #d7e8e5;
-  background: #ffffff;
+  border: 1px solid var(--line, #d7e8e5);
+  background: var(--panel, #ffffff);
   overflow: hidden;
   isolation: isolate;
   box-shadow: 0 12px 30px -24px rgba(10, 56, 62, 0.24);
@@ -200,8 +200,8 @@
 
 /* Soft mint accent card (03) */
 .tint {
-  background: linear-gradient(160deg, #ecf9f6 0%, #f8fdfc 55%, #ffffff 100%);
-  border-color: #c2e5dd;
+  background: linear-gradient(160deg, var(--tint, #ecf9f6) 0%, var(--raised, #f8fdfc) 55%, var(--panel, #ffffff) 100%);
+  border-color: var(--line, #c2e5dd);
 }
 
 /* Wide horizontal closing banner (06, spans 3 cols) */
@@ -211,8 +211,8 @@
   align-items: center;
   justify-content: space-between;
   gap: clamp(20px, 4vw, 48px);
-  background: linear-gradient(115deg, #f3fbf9 0%, #ffffff 55%, #f0f7fc 100%);
-  border-color: #cbe4df;
+  background: linear-gradient(115deg, var(--tint, #f3fbf9) 0%, var(--panel, #ffffff) 55%, var(--raised, #f0f7fc) 100%);
+  border-color: var(--line, #cbe4df);
   padding: clamp(24px, 2.8vw, 34px) clamp(26px, 3.2vw, 40px);
 }
 
@@ -280,9 +280,9 @@
   display: grid;
   place-items: center;
   border-radius: 14px;
-  background: linear-gradient(145deg, #e7faf6 0%, #eaf4fc 100%);
-  border: 1px solid #cceae4;
-  color: #087974;
+  background: linear-gradient(145deg, var(--tint, #e7faf6) 0%, var(--raised, #eaf4fc) 100%);
+  border: 1px solid var(--line, #cceae4);
+  color: var(--accent, #087974);
   transition:
     background 0.3s ease,
     border-color 0.3s ease,
@@ -300,11 +300,11 @@
 .index {
   font: 700 0.72rem / 1 ui-monospace, SFMono-Regular, Menlo, monospace;
   letter-spacing: 0.08em;
-  color: #7c989d;
+  color: var(--muted-ink, #7c989d);
   padding: 5px 9px;
   border-radius: 999px;
-  background: #f3f9f8;
-  border: 1px solid #e1eeeb;
+  background: var(--raised, #f3f9f8);
+  border: 1px solid var(--line, #e1eeeb);
 }
 
 .card h3 {
@@ -324,7 +324,7 @@
   margin: 0 0 20px;
   font-size: 0.9rem;
   line-height: 1.66;
-  color: #506373;
+  color: var(--muted-ink, #506373);
   max-width: 38ch;
 }
 
@@ -362,7 +362,7 @@
   font: 650 0.7rem / 1 ui-monospace, SFMono-Regular, Menlo, monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #6c8890;
+  color: var(--muted-ink, #6c8890);
   transition: color 0.25s ease;
 }
 
@@ -370,12 +370,12 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #b9d9d4;
+  background: var(--tint, #b9d9d4);
   transition: background 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card:hover .pillarTag {
-  color: #087974;
+  color: var(--accent, #087974);
 }
 
 .card:hover .pillarTag i {

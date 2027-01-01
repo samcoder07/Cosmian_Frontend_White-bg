@@ -1,5 +1,5 @@
 .section {
-  background: #fff;
+  background: var(--page, #fff);
 }
 .layout {
   display: grid;
@@ -21,12 +21,12 @@
   text-wrap: balance;
 }
 .story em {
-  color: #097575;
+  color: var(--accent, #097575);
   font-family: Georgia, serif;
   font-weight: 400;
 }
 .story p { max-width: 52ch; margin-bottom: 1rem; }
-.story p:first-of-type { color: #23384c; font-size: 1.12rem; }
+.story p:first-of-type { color: var(--ink, #23384c); font-size: 1.12rem; }
 .story a { margin-top: auto; }
 .poster {
   position: relative;
@@ -69,8 +69,8 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
 }
-.values article { padding-top: 1.4rem; border-top: 1px solid #c5dadb; }
-.values svg { color: #117775; }
+.values article { padding-top: 1.4rem; border-top: 1px solid var(--line, #c5dadb); }
+.values svg { color: var(--accent, #117775); }
 .values h3 { margin: .9rem 0 .55rem; font-size: 1.15rem; }
 .values p { margin: 0; max-width: 40ch; font-size: .92rem; }
 @media (max-width: 900px) {

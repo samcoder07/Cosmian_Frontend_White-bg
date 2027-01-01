@@ -56,7 +56,7 @@ await formPage.click('button[type="submit"]');
 await new Promise(resolve=>setTimeout(resolve,800));
 results.push({name:"contact-form",notice:await formPage.$eval('.form-notice',e=>e.textContent).catch(()=>null),validity:await formPage.$eval('form',e=>({valid:e.checkValidity(),fields:[...e.elements].filter(x=>!x.checkValidity?.()).map(x=>({name:x.name,reason:x.validationMessage,value:x.value}))}))});
 await formPage.close();
-const routes=["/","/services","/services/ai-development","/services/software-development","/services/mobile-development","/services/cloud-devops","/services/ui-ux-quality-engineering","/solutions","/industries","/portfolio","/technologies","/about","/blog","/contact","/legal/privacy-policy","/legal/terms-and-conditions","/legal/cookie-policy","/sitemap.xml","/robots.txt"];
+const routes=["/","/services","/services/ai-development","/services/software-development","/services/mobile-development","/services/cloud-devops","/services/ui-ux-quality-engineering","/solutions","/industries","/portfolio","/technologies","/about","/contact","/legal/privacy-policy","/legal/terms-and-conditions","/legal/cookie-policy","/sitemap.xml","/robots.txt"];
 results.push({name:"routes",statuses:await Promise.all(routes.map(async path=>({path,status:(await fetch(`${baseUrl}${path}`)).status})))});
 await browser.close();
 console.log(JSON.stringify(results,null,2));

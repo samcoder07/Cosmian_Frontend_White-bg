@@ -1,9 +1,68 @@
-[
-  "AI-Powered Business Solutions",
-  "Enterprise Application Solutions",
-  "SaaS Product Solutions",
-  "Business Process Automation",
-  "Custom CRM & ERP Solutions",
-  "Digital Transformation",
-  "AI-Powered Customer Support"
-]
+{
+  "label": "Solutions",
+  "title": "Technology for your",
+  "emphasis": "next challenge.",
+  "description": "See how software and AI can help your team handle routine tasks, connect systems and launch new products.",
+  "contact": "Discuss your project",
+  "browse": "Explore solutions",
+  "navigation": "Find a solution",
+  "example": "Example workflow",
+  "items": [
+    {
+      "title": "AI-Powered Business Solutions",
+      "short": "AI for business",
+      "icon": "BrainCircuit",
+      "description": "Turn documents and internal knowledge into answers your team can verify. An AI assistant can search approved sources and show exactly where each answer came from.",
+      "steps": ["Ask a question", "Search company files", "Review cited answers"],
+      "service": "ai-development"
+    },
+    {
+      "title": "Enterprise Application Solutions",
+      "short": "Enterprise applications",
+      "icon": "Building2",
+      "description": "Give teams a shared workspace for requests, permissions and approvals. A purchasing portal can show who owns each decision and keep a record of every change.",
+      "steps": ["Request a purchase", "Approve the budget", "Issue the order"],
+      "service": "software-development"
+    },
+    {
+      "title": "SaaS Product Solutions",
+      "short": "SaaS products",
+      "icon": "Layers3",
+      "description": "Build a subscription product with separate customer workspaces, flexible plans and usage tracking. Let customers try the product and upgrade without waiting for manual setup.",
+      "steps": ["Start a trial", "Invite teammates", "Choose a plan"],
+      "service": "software-development"
+    },
+    {
+      "title": "Business Process Automation",
+      "short": "Process automation",
+      "icon": "Workflow",
+      "description": "Connect the tools your staff already use and automate repetitive handoffs. For example, match incoming invoices to purchase orders and flag exceptions for review.",
+      "steps": ["Read an invoice", "Match order details", "Flag discrepancies"],
+      "service": "ai-development"
+    },
+    {
+      "title": "Custom CRM & ERP Solutions",
+      "short": "CRM & ERP",
+      "icon": "Database",
+      "description": "Keep customer records, inventory and billing in sync. Sales teams can check stock before promising a delivery date, while finance sees the same order details.",
+      "steps": ["Confirm a sale", "Reserve inventory", "Generate an invoice"],
+      "service": "software-development"
+    },
+    {
+      "title": "Digital Transformation",
+      "short": "Digital transformation",
+      "icon": "Cloud",
+      "description": "Replace aging systems in stages. Start with a single workflow, test it alongside the existing process and move more teams over once the results match.",
+      "steps": ["Map dependencies", "Migrate one workflow", "Verify the results"],
+      "service": "cloud-devops"
+    },
+    {
+      "title": "AI-Powered Customer Support",
+      "short": "Customer support",
+      "icon": "MessagesSquare",
+      "description": "Help customers resolve common questions through chat or voice. When a case needs a person, send the conversation and relevant account details to the right agent.",
+      "steps": ["Identify the issue", "Suggest a fix", "Hand off if needed"],
+      "service": "ai-development"
+    }
+  ]
+}

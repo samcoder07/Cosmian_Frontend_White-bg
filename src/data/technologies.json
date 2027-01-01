@@ -1,37 +1,114 @@
 [
   {
     "title": "AI & Machine Learning",
-    "items": "Python, LangChain, LangGraph, OpenAI APIs, Gemini, TensorFlow, PyTorch, Hugging Face, Vector Databases",
-    "icon": "BrainCircuit"
+    "items": [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "OpenAI APIs",
+      "Gemini",
+      "TensorFlow",
+      "PyTorch",
+      "Hugging Face",
+      "Vector Databases"
+    ],
+    "icon": "BrainCircuit",
+    "service": "ai-development",
+    "description": "Build assistants that search company documents, classify requests and help teams review information."
   },
   {
     "title": "Web Development",
-    "items": "React.js, Next.js, Angular, Vue.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS",
-    "icon": "Globe"
+    "items": [
+      "React.js",
+      "Next.js",
+      "Angular",
+      "Vue.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Tailwind CSS"
+    ],
+    "icon": "Globe",
+    "service": "software-development",
+    "description": "Create accessible websites and dashboards that adapt to different screens and respond quickly to user input."
   },
   {
     "title": "Backend Development",
-    "items": "Node.js, Express.js, NestJS, Python, FastAPI, Java, Spring Boot, PHP, Laravel, ASP.NET Core",
-    "icon": "Server"
+    "items": [
+      "Node.js",
+      "Express.js",
+      "NestJS",
+      "Python",
+      "FastAPI",
+      "Java",
+      "Spring Boot",
+      "PHP",
+      "Laravel",
+      "ASP.NET Core"
+    ],
+    "icon": "Server",
+    "service": "software-development",
+    "description": "Handle accounts, orders and business rules behind the interface, and expose them through APIs."
   },
   {
     "title": "Mobile Development",
-    "items": "Flutter, React Native, Swift, Kotlin, Android, iOS",
-    "icon": "Smartphone"
+    "items": [
+      "Flutter",
+      "React Native",
+      "Swift",
+      "Kotlin",
+      "Android",
+      "iOS"
+    ],
+    "icon": "Smartphone",
+    "service": "mobile-development",
+    "description": "Build native and cross-platform apps for tasks such as scheduling appointments and tracking deliveries."
   },
   {
     "title": "Databases & Storage",
-    "items": "PostgreSQL, MySQL, MongoDB, Redis, Microsoft SQL Server, Elasticsearch, Vector Databases",
-    "icon": "Database"
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Microsoft SQL Server",
+      "Elasticsearch",
+      "Vector Databases"
+    ],
+    "icon": "Database",
+    "service": "software-development",
+    "description": "Store transaction records, search large document collections and cache frequently requested data."
   },
   {
     "title": "Cloud & DevOps",
-    "items": "AWS, Microsoft Azure, Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins",
-    "icon": "Cloud"
+    "items": [
+      "AWS",
+      "Microsoft Azure",
+      "Google Cloud",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "GitHub Actions",
+      "Jenkins"
+    ],
+    "icon": "Cloud",
+    "service": "cloud-devops",
+    "description": "Provision infrastructure, test code changes and automate releases across development and production environments."
   },
   {
     "title": "Architecture & Integration",
-    "items": "REST APIs, GraphQL, Microservices, WebSockets, OAuth 2.0, Third-Party Integrations, Message Queues",
-    "icon": "Network"
+    "items": [
+      "REST APIs",
+      "GraphQL",
+      "Microservices",
+      "WebSockets",
+      "OAuth 2.0",
+      "Third-Party Integrations",
+      "Message Queues"
+    ],
+    "icon": "Network",
+    "service": "software-development",
+    "description": "Connect applications through APIs and events so updates can move between tools without manual data entry."
   }
 ]

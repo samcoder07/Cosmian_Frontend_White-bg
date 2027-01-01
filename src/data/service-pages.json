@@ -1,0 +1,64 @@
+{
+  "eyebrow": "Cosmian services",
+  "title": "From prototype",
+  "emphasis": "to production.",
+  "description": "Build a new app, automate a workflow or modernize the systems your business runs on. Choose a service to see what our designers and engineers can build with you.",
+  "image": "/assets/illustrations/about-computer-vision.webp",
+  "imageAlt": "Two engineers reviewing a computer vision model together",
+  "all": "All services",
+  "browse": "Browse services",
+  "discuss": "Discuss your project",
+  "capabilities": "Capabilities",
+  "expand": "More capabilities",
+  "examples": "Practical applications",
+  "examplesTitle": "What we can",
+  "examplesEmphasis": "build together.",
+  "scopeTitle": "Our capabilities",
+  "directoryTitle": "Choose a service",
+  "related": "Explore other services",
+  "closing": "Have a project",
+  "closingEmphasis": "in mind?",
+  "portfolio": "Explore our work",
+  "details": {
+    "ai-development": {
+      "alt": "Engineers reviewing an AI model on a workstation",
+      "examples": [
+        { "title": "Internal knowledge assistant", "text": "Give employees answers drawn from approved documents, with links to the passages they can check." },
+        { "title": "Invoice processing", "text": "Extract invoice details, compare them with purchase orders and route discrepancies to your finance team." },
+        { "title": "Customer support triage", "text": "Classify incoming requests and send each ticket to the right team with a summary of the conversation." }
+      ]
+    },
+    "software-development": {
+      "alt": "Software engineer working on an application across two monitors",
+      "examples": [
+        { "title": "Subscription software", "text": "Launch a web product with customer accounts, team permissions, subscription plans and usage reporting." },
+        { "title": "Operations dashboard", "text": "Bring orders, inventory and approvals into one workspace so staff can spot delays and assign follow-up tasks." },
+        { "title": "Legacy system migration", "text": "Move older workflows to modern services in stages while keeping existing integrations available." }
+      ]
+    },
+    "mobile-development": {
+      "alt": "Illustrated application dashboard with charts and reporting tools",
+      "examples": [
+        { "title": "Customer self-service", "text": "Let customers book appointments, make payments and track requests from their phones." },
+        { "title": "Field service app", "text": "Give field teams access to task lists, photos and inspection forms that sync when connectivity returns." },
+        { "title": "Cross-platform product", "text": "Share core features across iOS and Android while keeping navigation and notifications familiar on each platform." }
+      ]
+    },
+    "cloud-devops": {
+      "alt": "Server racks in a data center",
+      "examples": [
+        { "title": "Cloud migration", "text": "Map dependencies and migrate workloads in stages, with validation and rollback plans for each move." },
+        { "title": "Automated releases", "text": "Run tests and build checks on every change before deploying approved versions to production." },
+        { "title": "Application monitoring", "text": "Connect metrics, logs and alerts so engineers can trace slow requests and investigate outages." }
+      ]
+    },
+    "ui-ux-quality-engineering": {
+      "alt": "Designers discussing a product interface and its layout",
+      "examples": [
+        { "title": "Onboarding redesign", "text": "Study where users leave the sign-up flow and test a simpler journey with an interactive prototype." },
+        { "title": "Shared design system", "text": "Give designers and developers a consistent library of components, interaction patterns and accessibility guidance." },
+        { "title": "Regression testing", "text": "Automate checks for critical journeys such as registration and checkout across browsers and screen sizes." }
+      ]
+    }
+  }
+}
